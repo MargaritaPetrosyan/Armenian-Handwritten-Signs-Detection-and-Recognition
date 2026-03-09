@@ -51,11 +51,11 @@ MaxPooling
 - Conv2D (128 filters)
 MaxPooling
 
-Reshape
+- Reshape
 
-Bidirectional LSTM (128 units)
+- Bidirectional LSTM (128 units)
 
-Dense Layer (Softmax, 78 classes)
+- Dense Layer (Softmax, 78 classes)
 
 Total parameters:
 
