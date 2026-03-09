@@ -1,0 +1,1 @@
+# Armenian-Handwritten-Signs-Detection-and-Recognition
