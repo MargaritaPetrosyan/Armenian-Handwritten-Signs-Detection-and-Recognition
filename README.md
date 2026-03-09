@@ -2,7 +2,7 @@
 This project implements a deep learning system for Armenian handwritten character recognition using a CNN–BiLSTM hybrid architecture.
 The model is trained on the Mashtots Armenian Handwritten Letters Dataset and is capable of detecting and recognizing handwritten Armenian characters from images.
 
-The system includes:
+### The system includes:
 
 - Dataset download using the Kaggle API
 
@@ -18,7 +18,7 @@ The system includes:
 
 - Character recognition from a new input image
 
-Dataset
+### Dataset
 
 The model is trained using the Mashtots Armenian Handwritten Letters Dataset.
 
@@ -34,11 +34,11 @@ The dataset contains:
 
 - thousands of handwritten samples
 
-Model Architecture
+### Model Architecture
 
 The implemented model is a CNN–BiLSTM hybrid network.
 
-Architecture:
+### Architecture:
 
 - Input (64x64 grayscale image)
 
@@ -57,17 +57,17 @@ MaxPooling
 
 - Dense Layer (Softmax, 78 classes)
 
-Total parameters:
+### Total parameters:
 
 1,293,390
 Installation
 
-Clone the repository:
+### Clone the repository:
 
 git clone https://github.com/YOUR_USERNAME/armenian-handwritten-recognition.git
 cd armenian-handwritten-recognition
 
-Install dependencies:
+### Install dependencies:
 
 pip install tensorflow opencv-python imgaug scikit-learn seaborn kaggle
 Kaggle Dataset Setup
@@ -79,65 +79,47 @@ Place your Kaggle credentials in the environment variables:
 os.environ['KAGGLE_USERNAME'] = 'YOUR_USERNAME'
 os.environ['KAGGLE_KEY'] = 'YOUR_API_KEY'
 
-Download dataset:
+### Download dataset:
 
-kaggle datasets download -d metroyizheton/mashtots
-unzip mashtots.zip
-Training the Model
+- kaggle datasets download -d metroyizheton/mashtots
+- unzip mashtots.zip
+- Training the Model
 
-Run the Python script:
+### Run the Python script:
 
 python armenian_handwritten_signs_detection_and_recognition.py
 
-The script will:
+### The script will:
 
-Download the dataset
+- Download the dataset
 
-Preprocess the images
+- Preprocess the images
 
-Train the CNN–BiLSTM model
+- Train the CNN–BiLSTM model
 
-Evaluate the model
+- Evaluate the model
 
-Generate visualizations
+- Generate visualizations
 
-Results
+- Results
 
-The model achieves approximately:
+### Steps:
 
-Validation Accuracy ≈ 91%
+- Convert image to grayscale
 
-The project also produces:
+- Apply adaptive thresholding
 
-Training and validation loss curves
+- Detect contours
 
-Training and validation accuracy curves
+- Extract character bounding boxes
 
-Confusion matrix
+- Classify each detected character using the trained model
 
-Example predictions
-
-Character Detection
-
-The project includes a character detection module using OpenCV.
-
-Steps:
-
-Convert image to grayscale
-
-Apply adaptive thresholding
-
-Detect contours
-
-Extract character bounding boxes
-
-Classify each detected character using the trained model
-
-Example input image:
+### Example input image:
 
 test.png
 
-Example output:
+### Example output:
 
 Detected characters: ['36']
 Example
@@ -148,43 +130,44 @@ test.png
 
 The model detects the character and predicts the corresponding Armenian class.
 
-Project Structure
+### Project Structure
 .
 ├── armenian_handwritten_signs_detection_and_recognition.py
 ├── test.png
 ├── README.md
-Technologies Used
 
-Python
+### Technologies Used
 
-TensorFlow / Keras
+- Python
 
-OpenCV
+- TensorFlow / Keras
 
-NumPy
+- OpenCV
 
-Scikit-learn
+- NumPy
 
-Seaborn
+- Scikit-learn
 
-Matplotlib
+- Seaborn
 
-Kaggle API
+- Matplotlib
 
-Future Improvements
+- Kaggle API
 
-Possible extensions include:
+### Future Improvements
 
-Adding Grad-CAM interpretability
+- Possible extensions include:
 
-Improving character segmentation
+- Adding Grad-CAM interpretability
 
-Training with larger Armenian handwriting datasets
+- Improving character segmentation
 
-Real-time handwriting recognition
+- Training with larger Armenian handwriting datasets
 
-Deployment as a web application
+- Real-time handwriting recognition
 
-Author
+- Deployment as a web application
 
-Margarita Petrosyan
+### Author
+
+### Margarita Petrosyan
